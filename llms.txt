@@ -1,0 +1,9 @@
+# UnlimitedBD Media Correction Planner
+
+> Merge overlapping quality findings into bounded revision windows and propose conservative corrective actions with mandatory re-review.
+
+- [README](README.md): usage and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): audit function.
+
+Produces a non-executing correction plan. No automatic edit, replacement, deletion, approval or publish; findings and timestamps must be reviewed.
